@@ -5,7 +5,6 @@ members = ["crates/*"]
 [workspace.package]
 version = "0.1.0"
 authors = ["Emily Matheys <emilymatt96@gmail.com>"]
-description = "A collection of algorithms and suites for SLAM purposes"
 edition = "2024"
 license = "MIT"
 categories = ["algorithms", "science", "science::robotics"]
@@ -21,4 +20,3 @@ thiserror = { version = "2.0.11", default-features = false }
 tracing = { version = "0.1.41", default-features = false, features = ["attributes"] }
 
 mapping-algorithms = { path = "crates/mapping-algorithms" }
-mapping-suites = { path = "crates/mapping-suites" }
