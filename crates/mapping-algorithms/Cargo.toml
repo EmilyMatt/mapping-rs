@@ -5,8 +5,8 @@ authors.workspace = true
 description = "A collection of pure-rust algorithms, for spatial and SLAM purposes"
 edition.workspace = true
 license.workspace = true
-categories = ["algorithms", "science", "science::robotics"]
-keywords = ["algorithms", "mathematics", "science"]
+categories.workspace = true
+keywords.workspace = true
 repository.workspace = true
 
 [package.metadata.docs.rs]
